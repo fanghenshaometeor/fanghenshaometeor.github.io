@@ -140,6 +140,21 @@ author_profile: true
 <div class="pub-item" markdown="1">
 
 <div class="pub-item__head">
+<strong>EROW: Scrubbing-Resilient On-Device Watermarking for Classification and Language Models</strong>
+<span class="pub-item__year">2027</span>
+</div>
+
+<span class="pub-authors" style="font-family:Comic Neue; font-size:1em;">Yaxin XIAO, Haoyang LI, Yulin JIN, <b>Kun FANG</b>, Xiaoyu XU, Qingqing YE, Haibo HU</span>  
+<span class="pub-venue" style="font-family:Patrick Hand; font-size:1.1em;">AAAI Conference on Artificial Intelligence (AAAI)</span><br>
+<span style="font-size:0.85em;"><span class="ccf-badge">CCF-A</span> 
+<!-- <a href="https://ojs.aaai.org/index.php/AAAI/article/view/37141" class="pub-link pub-link--conf"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Conference</a> -->
+</span>
+
+</div>
+
+<div class="pub-item" markdown="1">
+
+<div class="pub-item__head">
 <strong>DIFT: Protecting Contrastive Learning against Data Poisoning Backdoor Attacks</strong>
 <span class="pub-item__year">2026</span>
 </div>
